@@ -7,7 +7,7 @@ from train import TrainConfig
 
 # ── Demo 参数（以后改动改这里即可）──────────────────────────────────────────────────
 
-PROFILE = "GPU_DEBUG"
+PROFILE = "XPU_DEBUG"
 
 LOG_DIR = Path(__file__).resolve().parent / "log"
 CKPT_PATH = Path("checkpoints/toyllm.pt")
